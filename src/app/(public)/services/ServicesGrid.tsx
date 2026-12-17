@@ -75,9 +75,9 @@ export default function ServicesGrid() {
                         src={imgSrc}
                         alt={s.title}
                         fill
-                        className="object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors duration-700" />
+                      <div className="absolute inset-0 bg-slate-950/15 group-hover:bg-transparent transition-colors duration-700" />
                       
                       {/* Floating Badge */}
                       <div className="absolute top-6 left-6">
@@ -99,8 +99,8 @@ export default function ServicesGrid() {
                         <h3 className="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">{s.title}</h3>
                       </div>
 
-                      <p className="text-slate-500 leading-relaxed mb-8">
-                        {s.blurb || "Professional security architecture tailored for high-risk environments and critical asset protection."}
+                      <p className="text-slate-600 leading-relaxed mb-8">
+                        {s.introduction}
                       </p>
 
                       {/* Capabilities List */}
@@ -127,7 +127,7 @@ export default function ServicesGrid() {
                           href={`/services/${s.slug}`}
                           className="group/btn flex items-center gap-3 bg-slate-950 text-white px-6 py-3 rounded-xl font-bold text-xs transition-all hover:bg-[#8f692b] hover:shadow-xl active:scale-95"
                         >
-                          EXPLORE UNIT
+                          LEARN MORE
                           <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
                         </Link>
                       </div> {/* End Action Bar */}
