@@ -17,7 +17,7 @@ const QA = [
   },
   {
     q: "Can you integrate with existing systems?",
-    a: "We install, upgrade, and integrate most mainstream CCTV and alarm systems with monitoring.",
+    a: "We install, upgrade, and integrate most mainstream intrusion alarm systems with 24/7 monitoring.",
   },
 ];
 

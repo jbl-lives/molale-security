@@ -61,26 +61,27 @@ export type TeamMember = {
 
 export const leadership: TeamMember[] = [
   {
-    name: "Kabelo Molale",
+    name: "OJ Molale",
     role: "Managing Director",
     bio: "Founder of Molale Security Services.",
     avatar: "/assets/images/people/molale.jpg",
   },
   {
-    name: "Naledi M.",
+    name: "L Mokgatusi.",
     role: "Head of Operations",
     bio: "Leads control room & field ops; ensures dispatch KPIs and SLAs are met across all shifts.",
+    avatar: "/assets/images/people/lydia.jpg",
+    
+  },
+  {
+    name: "M Ntlharapane.",
+    role: "Finance",
+    bio: "Designs officer training, competency refreshers and incident-report standards.",
     avatar: "/assets/images/people/maletsatsi.jpg",
   },
   {
-    name: "Thabiso R.",
-    role: "Training & Compliance",
-    bio: "Designs officer training, competency refreshers and incident-report standards.",
-    avatar: "/assets/images/people/lydia.jpg",
-  },
-  {
-    name: "Lerato P.",
-    role: "Client Services",
+    name: "V Mapedi.",
+    role: "Human Resources",
     bio: "Owns onboarding, service reviews and customer feedback loops.",
     avatar: "/assets/images/people/motlalepule.jpg",
   },
@@ -89,7 +90,7 @@ export const leadership: TeamMember[] = [
 export const milestones = [
   { year: 2016, title: "Founded", blurb: "Started as a small guarding team in Klerksdorp." },
   { year: 2018, title: "24/7 Control Room", blurb: "Launched our monitoring and rapid dispatch center." },
-  { year: 2021, title: "CCTV & Alarms", blurb: "Added installations, upgrades and maintenance." },
+  { year: 2021, title: "Alarm Installation", blurb: "Added intruder alarm installations, upgrades, and maintenance." },
   { year: 2024, title: "Training Academy", blurb: "Formalised officer upskilling and compliance refreshers." },
 ];
 

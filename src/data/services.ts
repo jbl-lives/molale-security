@@ -55,17 +55,17 @@ export const servicesFancy: ServiceCard[] = [
     process: ["Threat Analysis", "Itinerary Planning", "Security Detail Briefing", "Discreet Execution"]
   },
   {
-    slug: "cctv-alarms",
-    title: "CCTV & Alarms",
-    img: "/assets/services/cam.webp",
-    blurb: "Smart surveillance and integrated detection systems.",
-    introduction: "Leverage technology to secure your perimeter. We install and maintain sophisticated electronic security systems that act as your eyes when you aren't there.",
+    slug: "alarm-installation",
+    title: "Alarm Installation",
+    img: "/assets/services/alarm-installation.jpg",
+    blurb: "Professional intruder alarm installation, upgrades, and 24/7 response integration.",
+    introduction: "Protect your residential, commercial, or industrial property with professionally engineered intruder detection systems. We design, install, and maintain reliable alarm systems linked seamlessly to our 24/7 control room and rapid armed response units.",
     mainPoints: [
-      { title: "Remote Viewing", description: "Monitor your home or business from your smartphone anywhere in the world." },
-      { title: "Smart Detection", description: "AI-powered cameras that can distinguish between animals, vehicles, and human intruders." },
-      { title: "Technical Support", description: "Dedicated maintenance teams to ensure your system never goes offline." }
+      { title: "Custom System Design", description: "Tailored indoor and outdoor intrusion detection covering entry points, motion zones, and perimeter beams." },
+      { title: "Control Room Integration", description: "Direct signal transmission to our 24/7 monitoring center for immediate armed response dispatch." },
+      { title: "Maintenance & Upgrades", description: "Dedicated technical teams providing routine testing, battery health checks, and alarm system upgrades." }
     ],
-    process: ["Perimeter Consultation", "System Design", "Professional Installation", "Handover & User Training"]
+    process: ["Site Risk Assessment", "Alarm System Design", "Professional Installation", "Testing, Handover & Training"]
   },
   {
     slug: "screening",

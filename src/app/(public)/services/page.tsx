@@ -11,7 +11,7 @@ import PrimaryCta from "../home/components/sections/PrimaryCta";
 export const metadata: Metadata = {
   title: "Our Services | Molale Security",
   description:
-    "Armed response, guarding, VIP protection, CCTV & alarms, screening and investigations—PSIRA-compliant security services across Klerksdorp and surrounds.",
+    "Armed response, guarding, VIP protection, alarm installation, screening and investigations—PSIRA-compliant security services across Klerksdorp and surrounds.",
   alternates: { canonical: "/services" },
 };
 

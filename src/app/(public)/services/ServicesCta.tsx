@@ -9,7 +9,7 @@ export default function ServicesCta() {
                       flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
         <div>
           <h3 className="text-2xl md:text-3xl font-bold">Ready to secure your site?</h3>
-          <p className="mt-2 text-white/90">Get a tailored plan—guarding, alarms, CCTV and rapid response.</p>
+          <p className="mt-2 text-white/90">Get a tailored plan—guarding, alarm installation, and rapid response.</p>
         </div>
         <div className="flex flex-wrap gap-3">
           <Button asChild className="bg-white text-(--color-primary) hover:bg-white/90">

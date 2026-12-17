@@ -25,7 +25,7 @@ const QA = [
   { q: "Operational coverage perimeter?", a: "We maintain a 25km primary rapid-response radius from Klerksdorp, with on-demand tactical support extending up to 40km including Vaal Reefs and surrounding mining sectors." },
   { q: "Regulatory compliance status?", a: "Molale Security is 100% PSIRA compliant. We maintain active registrations, liability insurance, and rigorous internal audit standards for all deployed units." },
   { q: "Standard response timeframes?", a: "Our benchmark is 10–20 minutes within primary zones. Real-time GPS dispatching allows us to provide an accurate ETA the moment a call is logged." },
-  { q: "Infrastructure integration?", a: "Our technical division specializes in the installation and integration of high-definition CCTV and AI-driven alarm systems into our centralized monitoring grid." },
+  { q: "Alarm system integration?", a: "Our technical division specializes in the professional installation, upgrading, and integration of intrusion alarm systems into our centralized 24/7 monitoring grid." },
 ];
 
 export default function ServicesTrust() {

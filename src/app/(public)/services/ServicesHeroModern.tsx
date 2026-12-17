@@ -86,7 +86,7 @@ export default function ServicesHero() {
                         </div>
                         <div className="pl-6">
                           <p className="text-white text-sm font-bold tracking-tight">Advanced Tech</p>
-                          <p className="text-white/60 text-[10px] uppercase tracking-widest">AI-Driven Insights</p>
+                          <p className="text-white/60 text-[10px] uppercase tracking-widest">Real-Time Telemetry</p>
                         </div>
                     </div>
                     
@@ -104,7 +104,7 @@ export default function ServicesHero() {
 
         {/* Division Ticker */}
         <div className="mt-12 flex flex-wrap gap-8 justify-center md:justify-start opacity-40">
-            {["Guarding", "Armed Response", "CCTV", "Screening", "Investigations"].map((service) => (
+            {["Guarding", "Armed Response", "Alarm Installation", "Screening", "Investigations"].map((service) => (
               <span key={service} className="text-[11px] font-bold text-slate-900 uppercase tracking-[0.3em]">
                 {service}
               </span>

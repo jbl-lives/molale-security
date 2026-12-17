@@ -16,7 +16,7 @@ export default function AboutHero() {
                     About Molale Security
                   </h1>
                   <p className="mt-4 max-w-2xl mx-auto text-white/90">
-                    Protecting what matters—armed response, guarding, CCTV &amp; alarms,
+                    Protecting what matters—armed response, guarding, alarm installation,
                     screening, investigations, and training.
                   </p>
               </div>

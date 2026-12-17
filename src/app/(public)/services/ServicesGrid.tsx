@@ -7,7 +7,7 @@ import {
   ShieldCheck,
   Shield,
   Star,
-  Camera,
+  BellRing,
   IdCard,
   Search,
   ArrowRight,
@@ -20,7 +20,7 @@ const ICONS: Record<string, LucideIcon> = {
   "armed-response": ShieldCheck,
   "physical-guarding": Shield,
   "vip-protection": Star,
-  "cctv-alarms": Camera,
+  "alarm-installation": BellRing,
   screening: IdCard,
   "private-investigations": Search,
 };
@@ -35,7 +35,7 @@ const FEATURES: Record<string, string[]> = {
   "armed-response": ["24/7 Alarm Activations", "GPS-Tracked Patrol Routes", "Direct SAPS Liaison"],
   "physical-guarding": ["Tactical Site Placement", "Strict De-escalation Protocol", "Vetted Access Control"],
   "vip-protection": ["Advance Itinerary Planning", "Secure Transit Logistics", "Close Protection Teams"],
-  "cctv-alarms": ["High-Definition Monitoring", "System Health Audits", "Remote Viewing Integration"],
+  "alarm-installation": ["Intrusion Detection & Perimeter Beams", "24/7 Control Room Signal Integration", "System Upgrades & Technical Audits"],
   screening: ["ID & Credential Vetting", "Bio-Metric Integration", "Contractor Induction Logs"],
   "private-investigations": ["Forensic Evidence Gathering", "Surveillance Intelligence", "Legal Counsel Reporting"],
 };

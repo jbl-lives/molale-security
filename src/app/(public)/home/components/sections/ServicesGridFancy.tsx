@@ -4,14 +4,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { servicesFancy } from "@/data/services";
 import {
-  ShieldCheck, Shield, Star, Camera, IdCard, Search, ArrowRight,
+  ShieldCheck, Shield, Star, BellRing, IdCard, Search, ArrowRight,
 } from "lucide-react";
 
 const BLURBS: Record<string, string> = {
   "armed-response": "Elite rapid-response teams with GPS-tracked vehicle dispatch.",
   "physical-guarding": "Professional on-site presence for residential and industrial assets.",
   "vip-protection": "Specialized executive protection for high-profile individuals.",
-  "cctv-alarms": "State-of-the-art surveillance and integrated monitoring systems.",
+  "alarm-installation": "Professional intruder alarm installation, upgrades, and 24/7 response integration.",
   screening: "Comprehensive background vetting and tactical access control.",
   "private-investigations": "Discrete evidence gathering and corporate intelligence.",
 };
@@ -20,7 +20,7 @@ const ICONS: Record<string, any> = {
   "armed-response": ShieldCheck,
   "physical-guarding": Shield,
   "vip-protection": Star,
-  "cctv-alarms": Camera,
+  "alarm-installation": BellRing,
   screening: IdCard,
   "private-investigations": Search,
 };

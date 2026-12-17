@@ -36,7 +36,7 @@ export default function Footer() {
               {[
                 { label: "Armed Response", href: "/services/armed-response" },
                 { label: "Physical Guarding", href: "/services/physical-guarding" },
-                { label: "CCTV & Alarms", href: "/services/cctv-alarms" },
+                { label: "Alarm Installation", href: "/services/alarm-installation" },
                 { label: "VIP Protection", href: "/services/vip-protection" },
               ].map((link) => (
                 <li key={link.label}>
